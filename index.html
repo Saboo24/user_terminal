@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Terminal Profile</title>
+
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+#profilePage{ display:none; }
+</style>
+
+</head>
+<body>
+
+<div class="wrapper">
+<div class="terminal">
+
+    <div class="terminal-header">
+        <div class="dots">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+        </div>
+        <div class="terminal-title" id="terminalTitle">
+            root@elite-system:~$
+        </div>
+    </div>
+
+    <div id="formPage">
+        <form id="terminalForm">
+
+            <div class="group">
+                <label>> upload_profile_photo</label>
+                <label class="file-upload">
+                    <i class="fa-solid fa-image"></i> SELECT IMAGE
+                    <input type="file" id="photo" accept="image/*">
+                </label>
+            </div>
+
+            <div class="group">
+                <label>> full_name</label>
+                <div class="input-field">
+                    <i class="fa-solid fa-id-card"></i>
+                    <input type="text" id="fullname" required>
+                </div>
+            </div>
+
+            <div class="group">
+                <label>> username</label>
+                <div class="input-field">
+                    <i class="fa-solid fa-user"></i>
+                    <input type="text" id="username" required>
+                </div>
+            </div>
+
+            <div class="group">
+                <label>> email</label>
+                <div class="input-field">
+                    <i class="fa-solid fa-envelope"></i>
+                    <input type="email" id="email" required>
+                </div>
+            </div>
+
+            <div class="group">
+                <label>> phone</label>
+                <div class="input-field">
+                    <i class="fa-solid fa-phone"></i>
+                    <input type="tel" id="phone">
+                </div>
+            </div>
+
+            <div class="group">
+                <label>> gender</label>
+                <div class="radio-group">
+                    <label><input type="radio" name="gender" value="Male"> Male</label>
+                    <label><input type="radio" name="gender" value="Female"> Female</label>
+                </div>
+            </div>
+
+            <div class="group">
+                <label>> how_aymen_described_himself_in_workshop</label>
+                <textarea id="aymanWords"></textarea>
+            </div>
+
+            <button type="submit" class="terminal-btn">
+                <i class="fa-solid fa-paper-plane"></i> EXECUTE
+            </button>
+
+        </form>
+    </div>
+
+    <div id="profilePage">
+
+        <div class="terminal-output">
+
+            <div class="photo-box">
+                <img id="showPhoto" style="display:none;">
+            </div>
+
+            <p>> full_name: <span id="showFullname"></span></p>
+            <p>> username: <span id="showUsername"></span></p>
+            <p>> email: <span id="showEmail"></span></p>
+            <p>> phone: <span id="showPhone"></span></p>
+            <p>> gender: <span id="showGender"></span></p>
+            <p>> ayman_words: <span id="showAyman"></span></p>
+
+        </div>
+
+        <div class="back-line">
+            <a href="#" onclick="goBack()">> return_to_main</a>
+        </div>
+
+    </div>
+
+</div>
+</div>
+<script src="main.js"></script>
+</body>
+</html>
